@@ -1,19 +1,18 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: [
-    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
-    "./components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./app/**/*.{js,ts,jsx,tsx,mdx}",
-  ],
+  content: ["./components/**/*.{ts,tsx}", "./app/**/*.{ts,tsx}"],
   theme: {
     extend: {
-      backgroundImage: {
-        "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
-        "gradient-conic":
-          "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
+      colors: {
+        ink: "#0d1014",
+        panel: "#151a20",
+        line: "#323a45",
+        body: "#d3d8df",
+        muted: "#9ba5b3",
+        accent: "#ffb629",
+        linkedin: { DEFAULT: "#0a66c2", hover: "#0b57a4" },
       },
     },
   },
   plugins: [],
-  darkMode: "class",
 };

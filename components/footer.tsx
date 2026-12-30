@@ -1,16 +1,19 @@
-import React from "react";
+"use client";
+
+import LinkedInButton, { LinkedInUrl } from "./linkedin-button";
+import { useLanguage } from "@/context/language-context";
 
 export default function Footer() {
+  const { t } = useLanguage();
   return (
-    <footer className="mb-10 px-4 text-center text-gray-500">
-      <small className="mb-2 block text-xs">
-        &copy; {new Date().getFullYear()} Emilio. All rights reserved.
-      </small>
-      <p className="text-xs">
-        <span className="font-semibold">About this website:</span> built with
-        React & Next.js (App Router & Server Actions), TypeScript, Tailwind CSS,
-        Framer Motion, React Email & Resend, Vercel hosting.
-      </p>
+    <footer className="border-t border-line bg-panel">
+      <div className="wrap flex flex-col gap-6 py-10 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p className="font-bold text-white">{t.name}</p>
+          <LinkedInUrl />
+        </div>
+        <LinkedInButton size="sm" />
+      </div>
     </footer>
   );
 }
